@@ -5,18 +5,14 @@ A versioned collection of personal reflections on time, logic, systems, informat
 This wiki serves as an open notebook where writing is part of thinking.  
 Each entry is an evolving piece of reasoning — independent, yet interconnected.
 
----
-
-## 🧠 What is this?
+## What is this?
 
 This is not a blog in the traditional sense.  
 It is a **versioned thought lab**, where ideas are published, questioned, and sometimes rewritten entirely.
 
 You’re invited to read, share, reuse, or build upon what you find here.
 
----
-
-## ✍️ Latest entries
+## Latest entries
 
 Here are the 10 most recent reflections:
 
@@ -45,7 +41,7 @@ _(Older entries will be added as the archive grows.)_
 
 ---
 
-## 📘 About the project
+## About the project
 
 This wiki is version-controlled and exported periodically as a printable book.  
 Compiled releases are available [here](../../releases).
