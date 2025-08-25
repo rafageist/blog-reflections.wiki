@@ -1,9 +1,16 @@
-# Welcome
+```mermaid
+---
+title: "Reflections Landscape"
+---
+radar-beta
+  axis sc["Science"], en["Engineering"], ph["Philosophy"]
+  curve blog["Blog Focus"]{90, 90, 90}
+  max 100
+  min 0
 
-A versioned collection of personal reflections on time, logic, systems, information, and the boundaries of thought.
+```
 
-This wiki serves as an open notebook where writing is part of thinking.  
-Each entry is an evolving piece of reasoning — independent, yet interconnected.
+This wiki is a versioned collection of personal reflections on philosophy, science, and engineering. This wiki serves as an open notebook where writing is part of thinking. Each entry is an evolving piece of reasoning — independent, yet interconnected.
 
 ## What is this?
 
