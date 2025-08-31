@@ -1,3 +1,5 @@
+# Reflections Landscape
+
 ```mermaid
 ---
 title: "Reflections Landscape"
@@ -10,18 +12,22 @@ radar-beta
 
 ```
 
-This wiki is a versioned collection of personal reflections on philosophy, science, and engineering. This wiki serves as an open notebook where writing is part of thinking. Each entry is an evolving piece of reasoning — independent, yet interconnected.
+This wiki is a versioned collection of personal reflections on philosophy, science, and engineering. It serves as an open notebook where writing is part of the thinking process. Each entry is an evolving argument, independent in itself, yet interconnected with the whole.
 
 ## What is this?
 
-This is not a blog in the traditional sense.  
-It is a **versioned thought lab**, where ideas are published, questioned, and sometimes rewritten entirely.
+This is not a blog in the traditional sense. It is a **versioned thought lab**, where ideas are written, tested, questioned, and sometimes rewritten entirely.  
 
-You’re invited to read, share, reuse, or build upon what you find here.
+No entry is final. Each page is a snapshot in time: a record of reasoning that may later shift, branch, or collapse into a new form.  
+The value lies not only in the reflections themselves, but also in the visible history of how they change.  
+
+You are invited to read, question, reuse, or build upon what you find here.  
+
+---
 
 ## Latest entries
 
-Here are the 10 most recent reflections:
+The ten most recent reflections:
 
 - **2025.007 – [The Tool Is Not the Artist](./2025.007.-The-Tool-Is-Not-the-Artist)**  
   On AI, authorship, and the human nature of creation.
@@ -44,20 +50,21 @@ Here are the 10 most recent reflections:
 - **2025.001 – [Why Time Travel Is a False Problem](./2025.001.-Why-Time-Travel-Is-a-False-Problem)**  
   Time, causality, and narrative logic.
 
-_(Older entries will be added as the archive grows.)_
+_(Older entries will be added as the archive grows.)_  
 
 ---
 
 ## About the project
 
-This wiki is version-controlled and exported periodically as a printable book.  
-Compiled releases are available [here](../../releases).
+This wiki is versioned and periodically exported as a printable book.  
+Compiled releases are available [here](../../releases).  
 
 All content is licensed under **CC BY-SA 4.0**.  
-You may copy, modify, and redistribute with attribution.
+You may copy, modify, and redistribute with attribution.  
 
-For structure and background, see the main [README](../../).
+For background and repository structure, see the main [README](../../).  
 
-—
+---
+
 Rafael Rodríguez (`rafageist`)  
 [rafageist.com](https://rafageist.com)
