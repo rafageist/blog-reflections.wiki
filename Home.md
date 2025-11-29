@@ -29,6 +29,27 @@ You are invited to read, question, reuse, or build upon what you find here.
 
 The ten most recent reflections:
 
+- **2025.014 – [TOON vs JSON tabular: A technical review beyond the initial hype](./2025.014.-TOON-vs-JSON-tabular,-A-technical-review-beyond-the-initial-hype)**  
+  A calm and objective exploration of TOON format and where it brings real value.
+
+- **2025.013 – [Libertad: Entre el poder que impide y la mente que despierta](./2025.013.-Libertad.-Entre-el-poder-que-impide-y-la-mente-que-despierta)**  
+  Reflexión sobre los límites y matices del concepto de libertad.
+
+- **2025.012 – [El Dios que Olvida](./2025.012.-El-Dios-que-Olvida)**  
+  Un experimento lógico sobre la mente divina y sus consecuencias.
+
+- **2025.011 – [Aprender, estudiar, educar y la importancia de no confundir conceptos](./2025.011.-Aprender,-estudiar,-educar-y-la-importancia-de-no-confundir-conceptos)**  
+  Sobre la precisión conceptual en el debate educativo.
+
+- **2025.010 – [When Tech Debates Become Spam](./2025.010.-When-Tech-Debates-Become-Spam)**  
+  On tribal thinking and the misguided romanticism in technology debates.
+
+- **2025.009 – [El reformismo en dictadura es maquillaje para el tirano](./2025.009.-El-reformismo-en-dictadura-es-maquillaje-para-el-tirano)**  
+  Sobre la imposibilidad de reformar desde dentro un régimen autoritario.
+
+- **2025.008 – [La unidad no se logra con el filo del machete, sino con el calor que lo forja](./2025.008.-La-unidad-no-se-logra-con-el-filo-del-machete,-sino-con-el-calor-que-lo-forja)**  
+  Reflexión sobre la diferencia entre unidad impuesta y verdadera unidad.
+
 - **2025.007 – [The Tool Is Not the Artist](./2025.007.-The-Tool-Is-Not-the-Artist)**  
   On AI, authorship, and the human nature of creation.
 
@@ -37,18 +58,6 @@ The ten most recent reflections:
 
 - **2025.005 – [The Limits of the Infinite](./2025.005.-The-Limits-of-the-Infinite)**  
   Exploring paradoxes and boundaries in mathematical and metaphysical infinities.
-
-- **2025.004 – [The Deceived God](./2025.004.-The-Deceived-God)**  
-  On the impossibility of a finite concept of the divine.
-
-- **2025.003 – [Machines Can Code, but They Cannot Create](./2025.003.-Machines-Can-Code,-but-They-Cannot-Create)**  
-  A reflection on automation and authorship.
-
-- **2025.002 – [Machines Will Never Think](./2025.002.-Machines-Will-Never-Think)**  
-  Why cognition cannot be reduced to computation.
-
-- **2025.001 – [Why Time Travel Is a False Problem](./2025.001.-Why-Time-Travel-Is-a-False-Problem)**  
-  Time, causality, and narrative logic.
 
 _(Older entries will be added as the archive grows.)_  
 
